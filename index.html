@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RAÍZ — Atelier de mesas hechas a mano</title>
+  <meta name="description" content="Atelier de mesas de diseño hechas a mano en México. Comedores, escritorios y piezas a medida. Tres generaciones de oficio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='80' font-size='80' font-family='serif' fill='%23B85230'%3E✦%3C/text%3E%3C/svg%3E">
+</head>
+<body>
+
+  <!-- HEADER -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#inicio" class="logo">RA<em>í</em>Z</a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Abrir menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+    <nav class="nav" id="nav">
+      <div class="nav-inner">
+        <a href="#inicio">Inicio</a>
+        <a href="#servicios">Servicios</a>
+        <a href="#galeria">Galería</a>
+        <a href="#medida">A medida</a>
+        <a href="#nosotros">Nosotros</a>
+        <a href="#contacto">Contacto</a>
+      </div>
+      <div class="nav-foot">
+        <span>RAÍZ · Coyoacán, CDMX</span>
+        <span>2026</span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section id="inicio" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-text">
+        <span class="eyebrow">Atelier de mesas · Desde 1974</span>
+        <h1>Mesas hechas <em>a mano</em><br>en México.</h1>
+        <p class="lead">Tres generaciones tallando madera. Cada pieza es única, hecha al pedido en nuestro taller de Coyoacán y por aliados artesanos en Michoacán, Oaxaca y Puebla.</p>
+        <div style="display: flex; gap: 1.25rem; align-items: center; flex-wrap: wrap;">
+          <a href="#contacto" class="btn btn-fill btn-arrow">Solicitar información</a>
+          <a href="#galeria" class="btn btn-line">Ver el trabajo</a>
+        </div>
+        <div class="meta">
+          <span>50 años de oficio</span>
+          <span>Hecho a mano</span>
+        </div>
+      </div>
+      <div class="hero-img">
+        <img src="https://images.unsplash.com/photo-1577140917170-285929fb55b7?w=1100&q=85" alt="Mesa de roble macizo" />
+      </div>
+    </div>
+  </section>
+
+  <!-- MARQUEE -->
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>Roble · Nogal · Mezquite · Parota · Encino · Cobre · Barro · Piedra volcánica · Roble · Nogal · Mezquite · Parota · Encino · Cobre · Barro · Piedra volcánica</span>
+    </div>
+  </div>
+
+  <!-- SERVICIOS -->
+  <section id="servicios" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="left">
+          <span class="section-num">01 / Servicios</span>
+          <h2>Lo que hacemos.</h2>
+        </div>
+        <div class="right">
+          <p>Diseñamos y construimos mesas para casa, oficina y espacios comerciales. Cada proyecto comienza con una conversación.</p>
+        </div>
+      </div>
+
+      <div class="service-list reveal">
+
+        <div class="service-item">
+          <button class="service-trigger" style="display:contents;">
+            <span class="num">01</span>
+            <h3>Mesas de comedor</h3>
+            <span class="arrow">→</span>
+          </button>
+          <div class="service-detail">
+            <div class="service-detail-inner">
+              <div>
+                <p>La pieza central de la casa. Diseñamos comedores para 4, 6, 8 o 12 personas, con tableros de madera maciza y bases en madera, hierro o piedra.</p>
+                <ul>
+                  <li>Tableros de roble, nogal, mezquite o parota</li>
+                  <li>Acabados al aceite o a la cera</li>
+                  <li>Bases personalizables</li>
+                  <li>Producción de 4 a 8 semanas</li>
+                </ul>
+              </div>
+              <img src="https://images.unsplash.com/photo-1604061986761-d9d0cc41b0d1?w=800&q=80" alt="Comedor" loading="lazy" />
+            </div>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <button class="service-trigger" style="display:contents;">
+            <span class="num">02</span>
+            <h3>Escritorios</h3>
+            <span class="arrow">→</span>
+          </button>
+          <div class="service-detail">
+            <div class="service-detail-inner">
+              <div>
+                <p>Escritorios para casa o estudio, pensados para acompañarte muchos años. Desde piezas compactas hasta superficies generosas con cajones, cableado oculto y herrajes a medida.</p>
+                <ul>
+                  <li>Tamaños desde 100 cm hasta 220 cm</li>
+                  <li>Cajones con cierre suave</li>
+                  <li>Pasacables ocultos</li>
+                  <li>Patas en madera, hierro o latón</li>
+                </ul>
+              </div>
+              <img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=800&q=80" alt="Escritorio" loading="lazy" />
+            </div>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <button class="service-trigger" style="display:contents;">
+            <span class="num">03</span>
+            <h3>Mesas de centro y laterales</h3>
+            <span class="arrow">→</span>
+          </button>
+          <div class="service-detail">
+            <div class="service-detail-inner">
+              <div>
+                <p>Piezas pequeñas con presencia. Combinamos maderas con barro cocido, cobre martillado o piedra volcánica para crear mesitas que son objetos de diseño.</p>
+                <ul>
+                  <li>Formas circulares, cuadradas o esculpidas</li>
+                  <li>Materiales mixtos: madera + cerámica + metal</li>
+                  <li>Producción de 2 a 4 semanas</li>
+                </ul>
+              </div>
+              <img src="https://images.unsplash.com/photo-1554295405-abb8fd54f153?w=800&q=80" alt="Mesa de centro" loading="lazy" />
+            </div>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <button class="service-trigger" style="display:contents;">
+            <span class="num">04</span>
+            <h3>Consolas y barras</h3>
+            <span class="arrow">→</span>
+          </button>
+          <div class="service-detail">
+            <div class="service-detail-inner">
+              <div>
+                <p>Para entradas, recibidores, detrás de sofá o como barra de bar. Piezas largas y delgadas que organizan el espacio sin saturarlo.</p>
+                <ul>
+                  <li>Largos hasta 240 cm</li>
+                  <li>Estructuras en H o de patas finas</li>
+                  <li>Detalles en latón o hierro mate</li>
+                </ul>
+              </div>
+              <img src="https://images.unsplash.com/photo-1581539250439-c96689b516dd?w=800&q=80" alt="Consola" loading="lazy" />
+            </div>
+          </div>
+        </div>
+
+        <div class="service-item">
+          <button class="service-trigger" style="display:contents;">
+            <span class="num">05</span>
+            <h3>Proyectos comerciales</h3>
+            <span class="arrow">→</span>
+          </button>
+          <div class="service-detail">
+            <div class="service-detail-inner">
+              <div>
+                <p>Trabajamos con restaurantes, hoteles boutique, oficinas y showrooms. Desarrollamos colecciones a medida con producción seriada que conserva la sensación de hecho a mano.</p>
+                <ul>
+                  <li>Pedidos de 5 a 200 piezas</li>
+                  <li>Diseño exclusivo para tu marca</li>
+                  <li>Acompañamiento desde el render hasta la instalación</li>
+                </ul>
+              </div>
+              <img src="https://images.unsplash.com/photo-1517705008128-361805f42e86?w=800&q=80" alt="Proyecto comercial" loading="lazy" />
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- GALERÍA -->
+  <section id="galeria" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="left">
+          <span class="section-num">02 / Galería</span>
+          <h2>Trabajos recientes.</h2>
+        </div>
+        <div class="right">
+          <p>Una selección de piezas hechas en los últimos meses. Casas, departamentos, restaurantes y proyectos a medida.</p>
+        </div>
+      </div>
+
+      <div class="gallery reveal">
+        <div class="tile tall">      <img src="https://images.unsplash.com/photo-1577140917170-285929fb55b7?w=900&q=80" alt="Mesa de roble" loading="lazy" /></div>
+        <div class="tile square">    <img src="https://images.unsplash.com/photo-1604061986761-d9d0cc41b0d1?w=700&q=80" alt="Comedor" loading="lazy" /></div>
+        <div class="tile square">    <img src="https://images.unsplash.com/photo-1554295405-abb8fd54f153?w=700&q=80" alt="Mesa de centro" loading="lazy" /></div>
+        <div class="tile wide">      <img src="https://images.unsplash.com/photo-1530018607912-eff2daa1bac4?w=1100&q=80" alt="Mesa rústica" loading="lazy" /></div>
+        <div class="tile square">    <img src="https://images.unsplash.com/photo-1518455027359-f3f8164ba6bd?w=700&q=80" alt="Escritorio" loading="lazy" /></div>
+        <div class="tile square">    <img src="https://images.unsplash.com/photo-1532372320572-cda25653a26d?w=700&q=80" alt="Detalle" loading="lazy" /></div>
+        <div class="tile tall">      <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=900&q=80" alt="Cobre" loading="lazy" /></div>
+        <div class="tile square">    <img src="https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=700&q=80" alt="Barro" loading="lazy" /></div>
+        <div class="tile square">    <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?w=700&q=80" alt="Lateral" loading="lazy" /></div>
+        <div class="tile wide">      <img src="https://images.unsplash.com/photo-1611117775350-ac3950990985?w=1100&q=80" alt="Taller" loading="lazy" /></div>
+        <div class="tile square">    <img src="https://images.unsplash.com/photo-1574691250077-03a929faece5?w=700&q=80" alt="Mesa redonda" loading="lazy" /></div>
+        <div class="tile square">    <img src="https://images.unsplash.com/photo-1617806118233-18e1de247200?w=700&q=80" alt="Mesa rústica" loading="lazy" /></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- A MEDIDA -->
+  <section id="medida" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="left">
+          <span class="section-num">03 / A medida</span>
+          <h2>Diseñada<br><em>para tu espacio.</em></h2>
+        </div>
+        <div class="right">
+          <p>Si no encuentras la mesa exacta, la hacemos contigo. Te acompañamos desde el primer boceto hasta la entrega.</p>
+        </div>
+      </div>
+
+      <div class="process-grid reveal">
+        <div class="process-step">
+          <div class="num">01</div>
+          <div>
+            <h4>Conversación inicial</h4>
+            <p>Nos cuentas cómo es el espacio, para qué la quieres, qué referencias te gustan. Por WhatsApp, teléfono o videollamada.</p>
+          </div>
+        </div>
+        <div class="process-step">
+          <div class="num">02</div>
+          <div>
+            <h4>Boceto y materiales</h4>
+            <p>En 48 horas te enviamos un render 3D de la propuesta y muestras de los materiales para que veas y toques.</p>
+          </div>
+        </div>
+        <div class="process-step">
+          <div class="num">03</div>
+          <div>
+            <h4>Producción artesanal</h4>
+            <p>Una vez aprobado, comenzamos a producir. Te mandamos fotos del proceso para que sigas el avance desde casa.</p>
+          </div>
+        </div>
+        <div class="process-step">
+          <div class="num">04</div>
+          <div>
+            <h4>Entrega e instalación</h4>
+            <p>Llevamos la pieza, la armamos contigo y te dejamos un certificado de autenticidad firmado a mano.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="cta-block reveal">
+        <h3>¿Tienes un proyecto en mente?</h3>
+        <p>Cuéntanos qué necesitas. Atendemos proyectos residenciales y comerciales en toda la república.</p>
+        <div class="btns">
+          <a href="#contacto" class="btn btn-fill btn-arrow" style="background: var(--accent);">Iniciar proyecto</a>
+          <a data-wa="Hola RAÍZ, me interesa una mesa a medida" target="_blank" rel="noopener" class="btn btn-outline">WhatsApp</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NOSOTROS -->
+  <section id="nosotros" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="left">
+          <span class="section-num">04 / Nosotros</span>
+          <h2>Tres generaciones<br><em>en el mismo taller.</em></h2>
+        </div>
+        <div class="right">
+          <p>RAÍZ nació en 1974, en un taller pequeño en Coyoacán. Cincuenta años después, seguimos en el mismo barrio, con el mismo oficio.</p>
+        </div>
+      </div>
+
+      <div class="about-grid reveal">
+        <div class="about-text">
+          <p>Mi abuelo abrió el taller con un torno, dos cepillos y la idea de que una mesa bien hecha sobrevive a varias generaciones. Hoy somos doce personas, con aliados artesanos en Michoacán, Oaxaca y Puebla.</p>
+
+          <blockquote class="quote">
+            "Una mesa no es solo un mueble. Es donde se sirve el café, donde se firman los contratos, donde se cuenta el día. Tiene que aguantar todo eso."
+          </blockquote>
+
+          <p>No producimos en serie. Cada pieza nace de un pedido, lleva las marcas del proceso y el nombre del carpintero que la hizo. Trabajamos con maderas de origen responsable y técnicas que respetan el oficio.</p>
+          <p>Si visitas el taller, vas a ver virutas en el piso, oler la cera caliente y conocer al equipo. Eso también es parte de lo que hacemos.</p>
+        </div>
+
+        <div class="about-img-stack">
+          <img src="https://images.unsplash.com/photo-1611117775350-ac3950990985?w=600&q=80" alt="Taller" loading="lazy" />
+          <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?w=600&q=80" alt="Detalle" loading="lazy" />
+        </div>
+      </div>
+
+      <div class="about-stats reveal">
+        <div class="stat">
+          <div class="num">50+</div>
+          <div class="label">Años de oficio</div>
+        </div>
+        <div class="stat">
+          <div class="num">800</div>
+          <div class="label">Piezas entregadas</div>
+        </div>
+        <div class="stat">
+          <div class="num">12</div>
+          <div class="label">Personas en el equipo</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACTO -->
+  <section id="contacto" class="section">
+    <div class="container">
+      <div class="section-head reveal">
+        <div class="left">
+          <span class="section-num">05 / Contacto</span>
+          <h2>Hablemos.</h2>
+        </div>
+        <div class="right">
+          <p>Te respondemos en menos de 24 horas. Si es urgente, escríbenos directo por WhatsApp.</p>
+        </div>
+      </div>
+
+      <div class="contact-grid reveal">
+
+        <div class="contact-side">
+          <h3>Estamos al otro lado<br><em>del mensaje.</em></h3>
+          <p class="lead">Atelier abierto al público de lunes a sábado. Agenda una visita y conoce el proceso.</p>
+
+          <a data-wa="Hola RAÍZ, vengo del sitio web" target="_blank" rel="noopener" class="contact-link">
+            <div class="label">WhatsApp</div>
+            <div class="val">+52 55 1234 5678 <span>→</span></div>
+          </a>
+          <a href="mailto:hola@raiz-mesas.mx" class="contact-link">
+            <div class="label">Correo</div>
+            <div class="val">hola@raiz-mesas.mx <span>→</span></div>
+          </a>
+          <a href="#" class="contact-link">
+            <div class="label">Taller</div>
+            <div class="val">Coyoacán 142, CDMX <span>→</span></div>
+          </a>
+
+          <div class="socials-row">
+            <a href="#" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" aria-label="Facebook">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+            <a href="#" aria-label="Pinterest">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="22"/><path d="M9 14l3-6 3 6"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div>
+          <div class="form-card">
+            <h4>Mándanos un mensaje</h4>
+            <form id="contact-form">
+              <div class="row-2">
+                <div class="field">
+                  <label for="nombre">Nombre</label>
+                  <input id="nombre" type="text" required />
+                </div>
+                <div class="field">
+                  <label for="tel">Teléfono</label>
+                  <input id="tel" type="tel" />
+                </div>
+              </div>
+              <div class="field">
+                <label for="email">Correo</label>
+                <input id="email" type="email" required />
+              </div>
+              <div class="field">
+                <label for="asunto">Tipo de proyecto</label>
+                <select id="asunto" required>
+                  <option value="">Selecciona...</option>
+                  <option>Mesa para mi casa</option>
+                  <option>Proyecto comercial / hotelería</option>
+                  <option>Mesa a medida</option>
+                  <option>Visita al taller</option>
+                  <option>Otro</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="mensaje">Mensaje</label>
+                <textarea id="mensaje" required placeholder="Cuéntanos qué necesitas..."></textarea>
+              </div>
+              <button type="submit" class="btn btn-fill" style="width: 100%; justify-content: center; padding: 1.1rem;">
+                Enviar mensaje
+              </button>
+            </form>
+
+            <div id="contact-success" style="display:none; text-align:center; padding: 2rem 0;">
+              <div style="font-family: var(--serif); font-style: italic; font-size: 3rem; color: var(--accent);">✦</div>
+              <h3 style="font-size: 1.6rem; margin: 1rem 0 0.5rem;">¡Mensaje enviado!</h3>
+              <p>Te respondemos en menos de 24h.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="logo" style="color: var(--bg); font-size: 2rem;">RA<em style="color: var(--accent); font-style: italic;">í</em>Z</span>
+          <p>Atelier de mesas hechas a mano en México. Tres generaciones de oficio. Cada pieza es única.</p>
+        </div>
+        <div>
+          <h5>Navegación</h5>
+          <ul>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#medida">A medida</a></li>
+            <li><a href="#nosotros">Nosotros</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div>
+          <h5>Atelier</h5>
+          <ul>
+            <li>Coyoacán 142, CDMX</li>
+            <li>Lun – Sáb · 10–18h</li>
+            <li>+52 55 1234 5678</li>
+            <li>hola@raiz-mesas.mx</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 RAÍZ — Atelier de mesas. Demo.</span>
+        <span>Hecho con ✦ en Coyoacán</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- LIGHTBOX -->
+  <div class="lightbox" id="lightbox">
+    <button class="close" id="lb-close" aria-label="Cerrar">×</button>
+    <button class="nav-arrow prev" id="lb-prev" aria-label="Anterior">‹</button>
+    <img id="lightbox-img" src="" alt="" />
+    <button class="nav-arrow next" id="lb-next" aria-label="Siguiente">›</button>
+  </div>
+
+  <!-- WhatsApp FAB -->
+  <a class="fab-wa" data-wa="Hola RAÍZ, vengo del sitio web" target="_blank" rel="noopener" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.2-1.8-.9-2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.3-.5-2.4-1.5-.9-.8-1.5-1.8-1.7-2.1-.2-.3 0-.5.1-.6l.5-.5c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5-.1-.2-.7-1.6-1-2.2-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.5.1-.7.4-.3.3-1 1-1 2.4s1 2.8 1.2 3c.1.2 2.1 3.2 5 4.5 1.8.7 2.5.8 3.4.7.5-.1 1.7-.7 1.9-1.4.2-.6.2-1.2.1-1.4 0-.2-.2-.2-.5-.4zM12 2.2C6.6 2.2 2.2 6.6 2.2 12c0 1.7.4 3.4 1.3 4.9L2 22l5.3-1.4c1.4.8 3.1 1.2 4.7 1.2 5.4 0 9.8-4.4 9.8-9.8S17.4 2.2 12 2.2zm0 17.9c-1.5 0-3-.4-4.3-1.2l-.3-.2-3.2.8.9-3.1-.2-.3a8.1 8.1 0 1115 .1c-1.4 2.4-4 3.9-7.9 3.9z"/></svg>
+  </a>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
